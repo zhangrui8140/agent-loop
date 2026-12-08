@@ -1,0 +1,24 @@
+[project]
+name = "agent-loop"
+version = "0.1.0"
+description = "手写 agent 循环：多工具、失败重试、最大步数、异步（项目 1）"
+readme = "README.md"
+authors = [
+    { name = "zhangrui8140", email = "lifeway8140@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=3.39.0",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+agent-loop = "agent_loop:main"
+
+[build-system]
+requires = ["uv_build>=0.11.32,<0.12.0"]
+build-backend = "uv_build"
+
+[[tool.uv.index]]
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+default = true
